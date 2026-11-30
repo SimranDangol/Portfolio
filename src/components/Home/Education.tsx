@@ -7,14 +7,16 @@ interface EducationItem {
   institution: string;
   location: string;
   period: string;
+  coursework?: string;
 }
 
 const educationList: EducationItem[] = [
   {
-    degree: "Bachelor of Computer Science & Software Engineering",
+    degree: "B.Sc. Computer Science & Software Engineering",
     institution: "Patan College for Professional Studies",
-    location: "Kupondole, Lalitpur",
+    location: "Lalitpur, Nepal",
     period: "Oct 2022 - Jun 2025",
+    coursework: "Data Structures, Databases, Networks, Web Technologies, Mobile Development, Agile",
   },
 ];
 
@@ -57,6 +59,12 @@ export default function Education() {
                 <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-0.5">
                   {item.institution}
                 </p>
+                {item.coursework && (
+                  <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-2 font-mono leading-relaxed">
+                    <span className="font-semibold text-zinc-600 dark:text-zinc-300">Coursework: </span>
+                    {item.coursework}
+                  </p>
+                )}
               </div>
               <div className="flex flex-col items-start sm:items-end gap-1.5 shrink-0">
                 <span className="font-mono text-xs text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 px-3 py-1 rounded-full font-medium">
