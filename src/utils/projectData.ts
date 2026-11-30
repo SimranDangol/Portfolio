@@ -3,31 +3,31 @@ import { Project } from "../../types";
 export const projectData: Project[] = [
   {
     id: 1,
-    title: "Agentic IT Support Assistant",
+    title: "Agentic RAG IT Support Copilot",
     description:
-      "Agentic RAG-based IT support assistant built with Python and Next.js for answering internal IT helpdesk questions using a knowledge base.",
+      "Enterprise Agentic RAG system built with LangGraph and FastAPI routing IT queries across a Pinecone knowledge base and Tavily fallback, achieving 97.2% hit rate@4 and cutting unsupported claims to 0.8% via LLM-as-Judge.",
     image: "/agentic-rag.png",
-    tech: ["Python", "Next.js", "LangChain", "RAG", "Pinecone", "TypeScript"],
+    tech: ["LangGraph", "FastAPI", "Pinecone", "Next.js", "Python", "Docker", "LangSmith"],
     link: "https://agentic-rag-it-support-sandy.vercel.app/",
-    github: "https://github.com/SimranDangol",
+    github: "https://github.com/SimranDangol/agentic-rag-it-support",
     category: "Agentic AI",
   },
   {
     id: 2,
     title: "Real-Time Voice Assistant",
     description:
-      "A browser-based conversational AI system that converts speech into text, generates streamed AI responses, and speaks them back with low latency.",
+      "Low-latency voice agent combining Deepgram speech-to-text, LLM tool calling, and streaming TTS with sub-877ms audio onset latency, real-time barge-in interruptions via AbortController, and Redis/BullMQ production hardening.",
     image: "/voice-assistant.png",
-    tech: ["Next.js", "WebSocket", "Deepgram", "Groq / LLMs", "Node.js", "Web Audio API"],
+    tech: ["TypeScript", "Express", "WebSockets", "Deepgram", "Next.js", "Redis", "BullMQ", "PostgreSQL"],
     link: "https://real-time-voice-assistant-acno.vercel.app/",
-    github: "https://github.com/SimranDangol",
+    github: "https://github.com/SimranDangol/Real-Time-Voice-Assistant",
     category: "Voice AI",
   },
   {
     id: 3,
     title: "Nepal Road Map Visualization",
     description:
-      "An interactive geographic visualization tool mapping national highways, feeder roads, and urban road networks across Nepal with geospatial data.",
+      "Interactive geospatial visualization mapping national highways, feeder roads, and urban road networks across Nepal with dynamic routing and layered vector data.",
     image: "/Project9.png",
     tech: ["React", "Leaflet", "GeoJSON", "Tailwind CSS"],
     link: "https://np-road-map.vercel.app/",
@@ -38,7 +38,7 @@ export const projectData: Project[] = [
     id: 4,
     title: "Recruitment & Job Portal",
     description:
-      "End-to-end recruitment platform connecting job seekers and recruiters with applicant tracking, resume uploads, and custom filtering.",
+      "Full-stack recruitment marketplace connecting applicants and hiring teams with resume parsing, stage pipelines, and role-based applicant tracking.",
     image: "/Project6.png",
     tech: ["React", "Express", "MongoDB", "Node.js", "Tailwind CSS"],
     link: "https://job-portal-7std.onrender.com",
