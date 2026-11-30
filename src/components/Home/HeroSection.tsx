@@ -26,7 +26,7 @@ export default function HeroSection() {
             >
               <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse flex-shrink-0" />
               <span className="font-mono text-[11px] tracking-[0.16em] uppercase text-zinc-500 dark:text-zinc-400">
-                FULL STACK DEVELOPER &mdash; KATHMANDU, NEPAL
+                SOFTWARE ENGINEER &mdash; KATHMANDU, NEPAL
               </span>
             </motion.div>
 
