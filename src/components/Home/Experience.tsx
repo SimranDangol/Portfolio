@@ -58,7 +58,7 @@ const experiences: ExperienceItem[] = [
   {
     company: "Metalogic Software Pvt. Ltd.",
     role: "Full Stack Developer Intern",
-    date: "Sep 2023 - Dec 2023",
+    date: "Jun 2023 - Sep 2023",
     current: false,
     details: [
       "Enabled instant real-time data sync using Socket.IO, eliminating manual polling and delivering live UI updates with sub-200ms event latency.",

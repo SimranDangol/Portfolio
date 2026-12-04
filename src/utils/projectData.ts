@@ -36,13 +36,13 @@ export const projectData: Project[] = [
   },
   {
     id: 4,
-    title: "Recruitment & Job Portal",
+    title: "Dub Studio",
     description:
-      "Full-stack recruitment marketplace connecting applicants and hiring teams with resume parsing, stage pipelines, and role-based applicant tracking.",
-    image: "/Project6.png",
-    tech: ["React", "Express", "MongoDB", "Node.js", "Tailwind CSS"],
-    link: "https://job-portal-7std.onrender.com",
-    github: "https://github.com/SimranDangol",
-    category: "Full Stack",
+      "Dub Studio is an AI-powered browser workspace that transcribes, translates, and dubs short videos in real time. Built with Next.js, TypeScript, React, and Web Audio API, it integrates Groq, Gemini, and ElevenLabs while supporting timeline editing, audio mixing, and video export.",
+    image: "/dub-studio.png",
+    tech: ["Next.js", "TypeScript", "Groq", "Gemini", "ElevenLabs", "Web Audio"],
+    link: "https://dub-studio-nine.vercel.app/",
+    github: "https://github.com/SimranDangol/dub-studio",
+    category: "AI",
   },
 ];
