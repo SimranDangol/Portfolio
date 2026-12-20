@@ -38,7 +38,7 @@ export default function HeroSection() {
             >
               <span className="inline-block">I design and build</span>
               <br />
-              <span className="inline-block">web products,</span>
+              <span className="inline-block">AI-powered web products,</span>
               <br />
               <span className="inline-block">
                 <span className="text-zinc-400 dark:text-zinc-500">from the</span> ground up.
@@ -51,8 +51,8 @@ export default function HeroSection() {
               transition={{ duration: 0.5, delay: 0.25 }}
               className="text-base sm:text-lg text-zinc-600 dark:text-zinc-400 max-w-xl leading-relaxed font-normal"
             >
-              I work across the full stack and agentic workflows, and love
-              taking full ownership of products from level 0 to production.
+              I work across the full stack, AI systems, and agentic workflows,
+              taking full ownership from an early prototype to production.
             </motion.p>
 
             <motion.div
@@ -117,16 +117,6 @@ export default function HeroSection() {
             </p>
             <p className="text-zinc-800 dark:text-zinc-300 font-sans text-sm">
               English (professional), Nepali (native)
-            </p>
-          </div>
-
-          <div>
-            <p className="text-zinc-500 dark:text-zinc-400 uppercase tracking-widest mb-1.5">
-              OPEN FOR
-            </p>
-            <p className="text-emerald-600 dark:text-emerald-400 font-sans text-sm flex items-center gap-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              Full-time remote engineering roles
             </p>
           </div>
         </motion.div>

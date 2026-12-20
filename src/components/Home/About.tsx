@@ -54,7 +54,7 @@ export default function About() {
               to use.
             </p>
             <p>
-              Currently, I engineer full-stack platforms and autonomous agentic
+              I have engineered full-stack platforms and autonomous agentic
               workflows at{" "}
               <a
                 href="https://playcv.ai"
@@ -75,7 +75,7 @@ export default function About() {
             </p>
           </div>
 
-          <div className="pt-6 border-t border-zinc-200 dark:border-zinc-200/80 dark:border-zinc-800/80 grid grid-cols-1 sm:grid-cols-2 gap-6 font-mono text-xs">
+          <div className="pt-6 border-t border-zinc-200 dark:border-zinc-800/80 grid grid-cols-1 sm:grid-cols-2 gap-6 font-mono text-xs">
             <div>
               <p className="text-zinc-500 uppercase tracking-widest mb-1.5">
                 ROLE
@@ -100,16 +100,6 @@ export default function About() {
               </p>
               <p className="text-zinc-200 font-sans text-sm">
                 English (fluent), Nepali (native)
-              </p>
-            </div>
-
-            <div>
-              <p className="text-zinc-500 uppercase tracking-widest mb-1.5">
-                OPEN FOR
-              </p>
-              <p className="text-emerald-400 font-sans text-sm flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                Full-time remote engineering roles
               </p>
             </div>
           </div>

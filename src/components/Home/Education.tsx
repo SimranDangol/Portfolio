@@ -15,7 +15,7 @@ const educationList: EducationItem[] = [
     degree: "B.Sc. Computer Science & Software Engineering",
     institution: "Patan College for Professional Studies",
     location: "Lalitpur, Nepal",
-    period: "Oct 2022 - Jun 2025",
+    period: "Sep 2022 - Jun 2025",
     coursework: "Data Structures, Databases, Networks, Web Technologies, Mobile Development, Agile",
   },
 ];

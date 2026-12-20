@@ -15,8 +15,8 @@ const experiences: ExperienceItem[] = [
   {
     company: "PlayCV.ai",
     role: "Software Engineer",
-    date: "Dec 2025 - Present",
-    current: true,
+    date: "Dec 2025 - Dec 2026",
+    current: false,
     details: [
       "Replaced synchronous HTTP requests with an event-driven background pipeline on GCP Cloud Tasks and Cloud Storage, cutting AI report delivery time by 85% (from ~5 minutes to under 45 seconds).",
       "Added a 3-minute session qualification gate to automatically drop incomplete calls before heavy LLM evaluation, reducing downstream OpenAI API and cloud compute costs by 25%.",
