@@ -39,7 +39,7 @@ export const projectData: Project[] = [
     title: "Campus Knowledge Assistant",
     description:
       "Campus policy assistant that answers questions from university documents with page citations and role-based access control. Built with hybrid PostgreSQL/pgvector retrieval, FastAPI, and Next.js, with an optional LangGraph workflow.",
-    image: "/campus-rag-agent-mode.png",
+    image: "/campus-rag-ui-preview.png",
     tech: ["Python", "FastAPI", "Next.js", "PostgreSQL", "pgvector", "LangGraph", "Groq"],
     link: "https://campus-rag-web-lake.vercel.app/",
     github: "https://github.com/SimranDangol/Campus_Knowledge_Assistant_RAG",
