@@ -36,13 +36,13 @@ export const projectData: Project[] = [
   },
   {
     id: 4,
-    title: "Dub Studio",
+    title: "Campus Knowledge Assistant",
     description:
-      "Dub Studio is an AI-powered browser workspace that transcribes, translates, and dubs short videos in real time. Built with Next.js, TypeScript, React, and Web Audio API, it integrates Groq, Gemini, and ElevenLabs while supporting timeline editing, audio mixing, and video export.",
-    image: "/dub-studio.png",
-    tech: ["Next.js", "TypeScript", "Groq", "Gemini", "ElevenLabs", "Web Audio"],
-    link: "https://dub-studio-nine.vercel.app/",
-    github: "https://github.com/SimranDangol/dub-studio",
-    category: "AI",
+      "Campus policy assistant that answers questions from university documents with page citations and role-based access control. Built with hybrid PostgreSQL/pgvector retrieval, FastAPI, and Next.js, with an optional LangGraph workflow.",
+    image: "/campus-rag-agent-mode.png",
+    tech: ["Python", "FastAPI", "Next.js", "PostgreSQL", "pgvector", "LangGraph", "Groq"],
+    link: "https://campus-rag-web-lake.vercel.app/",
+    github: "https://github.com/SimranDangol/Campus_Knowledge_Assistant_RAG",
+    category: "RAG",
   },
 ];
