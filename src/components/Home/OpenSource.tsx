@@ -17,7 +17,7 @@ const contributions: Contribution[] = [
     pr: 138078,
     title: "Clarify named collection visibility in backup check",
     description:
-      "Docs now warn that the named-collections backup diagnostic can return empty under scoped SHOW privileges — an empty result is inconclusive unless the user can see all collections. Included in ClickHouse 26.12.",
+      "The backup diagnostic's named-collections query could return empty under scoped SHOW privileges, wrongly implying no collections exist. Docs now state an empty result is inconclusive unless the user can see all collections — shipped in ClickHouse 26.12.",
     language: "Documentation",
   },
   {
