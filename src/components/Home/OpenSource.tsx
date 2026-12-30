@@ -17,7 +17,7 @@ const contributions: Contribution[] = [
     pr: 138078,
     title: "Clarify named collection visibility in backup check",
     description:
-      "The backup diagnostic's named-collections query could return empty under scoped SHOW privileges, wrongly implying no collections exist. Docs now state an empty result is inconclusive unless the user can see all collections — shipped in ClickHouse 26.12.",
+      "An empty named-collections result could wrongly suggest none existed when SHOW privileges were limited. The docs now explain this. Shipped in 26.12.",
     language: "Documentation",
   },
   {
@@ -31,9 +31,9 @@ const contributions: Contribution[] = [
   {
     repo: "ClickHouse/clickhouse-js",
     pr: 1352,
-    title: "Add test runner suite to Node.js CI",
+    title: "Run test-runner suite in Node.js CI",
     description:
-      "Extended the CI pipeline to run the full test-runner suite, catching regressions before merge.",
+      "The clickhouse-test-runner Vitest suite existed but no CI job ran it. Wired it into the code-quality job so harness regressions now fail the build. Closes issue #1324.",
     language: "TypeScript",
   },
   {
