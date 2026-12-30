@@ -13,6 +13,14 @@ interface Contribution {
 
 const contributions: Contribution[] = [
   {
+    repo: "lidaobing/python-lunardate",
+    pr: 34,
+    title: "Fix comparisons with datetime.date",
+    description:
+      "Fixed inconsistent LunarDate vs datetime.date equality and ordering, with doctests in both operand orders. Merged upstream; closes issue #31.",
+    language: "Python",
+  },
+  {
     repo: "ClickHouse/ClickHouse",
     pr: 138078,
     title: "Clarify backup diagnostics under scoped privileges",
