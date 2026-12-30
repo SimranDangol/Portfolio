@@ -13,6 +13,14 @@ interface Contribution {
 
 const contributions: Contribution[] = [
   {
+    repo: "alexeyco/simpletable",
+    pr: 34,
+    title: "Add support for multiple header rows",
+    description:
+      "Added a Header.Rows field rendering ordered multi-row headers with the single-row field kept as fallback. Approved by maintainer; closes issue #14.",
+    language: "Go",
+  },
+  {
     repo: "lidaobing/python-lunardate",
     pr: 34,
     title: "Fix comparisons with datetime.date",
