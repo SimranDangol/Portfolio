@@ -13,36 +13,12 @@ interface Contribution {
 
 const contributions: Contribution[] = [
   {
-    repo: "alexeyco/simpletable",
-    pr: 34,
-    title: "Add support for multiple header rows",
-    description:
-      "Added a Header.Rows field rendering ordered multi-row headers with the single-row field kept as fallback. Approved by maintainer; closes issue #14.",
-    language: "Go",
-  },
-  {
-    repo: "lidaobing/python-lunardate",
-    pr: 34,
-    title: "Fix comparisons with datetime.date",
-    description:
-      "Fixed inconsistent LunarDate vs datetime.date equality and ordering, with doctests in both operand orders. Merged upstream; closes issue #31.",
-    language: "Python",
-  },
-  {
     repo: "ClickHouse/ClickHouse",
     pr: 138078,
-    title: "Clarify backup diagnostics under scoped privileges",
+    title: "Clarify named collection visibility in backup check",
     description:
-      "Improved error messaging when backup operations run under restricted permissions, merged upstream.",
-    language: "C++",
-  },
-  {
-    repo: "ClickHouse/clickhouse-js",
-    pr: 1352,
-    title: "Add test runner suite to Node.js CI",
-    description:
-      "Extended the CI pipeline to run the full test-runner suite, catching regressions before merge.",
-    language: "TypeScript",
+      "Docs now warn that the named-collections backup diagnostic can return empty under scoped SHOW privileges — an empty result is inconclusive unless the user can see all collections. Included in ClickHouse 26.12.",
+    language: "Documentation",
   },
   {
     repo: "supabase/supabase",
@@ -53,14 +29,51 @@ const contributions: Contribution[] = [
     language: "MDX",
   },
   {
+    repo: "ClickHouse/clickhouse-js",
+    pr: 1352,
+    title: "Add test runner suite to Node.js CI",
+    description:
+      "Extended the CI pipeline to run the full test-runner suite, catching regressions before merge.",
+    language: "TypeScript",
+  },
+  {
+    repo: "alexeyco/simpletable",
+    pr: 34,
+    title: "Add support for multiple header rows",
+    description:
+      "Added a Header.Rows field rendering ordered multi-row headers, with the single-row field kept as fallback. Closes issue #14.",
+    language: "Go",
+  },
+  {
+    repo: "lidaobing/python-lunardate",
+    pr: 34,
+    title: "Fix comparisons with datetime.date",
+    description:
+      "Fixed inconsistent LunarDate vs datetime.date equality and ordering, with doctests in both operand orders. Closes issue #31.",
+    language: "Python",
+  },
+  {
     repo: "dreamshiftdev/dreamshift",
     pr: 7725,
     title: "Fix stale to-do keys on GitHub imports",
     description:
-      "Stopped imports from reusing old to-do keys and added a regression test. Merged upstream.",
+      "Stopped imports from reusing old to-do keys and added a regression test.",
     language: "TypeScript",
   },
 ];
+
+const LANGUAGE_STYLES: Record<string, string> = {
+  Go: "text-cyan-700 dark:text-cyan-300 border-cyan-300 dark:border-cyan-800 bg-cyan-50 dark:bg-cyan-950/40",
+  Python:
+    "text-blue-700 dark:text-blue-300 border-blue-300 dark:border-blue-800 bg-blue-50 dark:bg-blue-950/40",
+  TypeScript:
+    "text-sky-700 dark:text-sky-300 border-sky-300 dark:border-sky-800 bg-sky-50 dark:bg-sky-950/40",
+  "C++":
+    "text-rose-700 dark:text-rose-300 border-rose-300 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/40",
+  MDX: "text-violet-700 dark:text-violet-300 border-violet-300 dark:border-violet-800 bg-violet-50 dark:bg-violet-950/40",
+  Documentation:
+    "text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/40",
+};
 
 export default function OpenSource() {
   return (
@@ -124,7 +137,12 @@ export default function OpenSource() {
               </p>
 
               <div className="mt-3">
-                <span className="font-mono text-xs text-zinc-500 dark:text-zinc-500 border border-zinc-200 dark:border-zinc-800 px-2 py-0.5 rounded bg-zinc-50 dark:bg-zinc-950/60">
+                <span
+                  className={`font-mono text-xs px-2 py-0.5 rounded border ${
+                    LANGUAGE_STYLES[c.language] ??
+                    "text-zinc-600 dark:text-zinc-300 border-zinc-300 dark:border-zinc-600"
+                  }`}
+                >
                   {c.language}
                 </span>
               </div>
@@ -139,7 +157,7 @@ export default function OpenSource() {
           transition={{ duration: 0.5, delay: 0.3 }}
           className="mt-6 text-center font-mono text-xs text-zinc-500 dark:text-zinc-400"
         >
-          All contributions merged upstream — see more on{" "}
+          See more on{" "}
           <a
             href="https://github.com/SimranDangol"
             target="_blank"
